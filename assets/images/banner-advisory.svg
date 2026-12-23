@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 420" width="1440" height="420" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D2638"/>
+      <stop offset="52%" stop-color="#145886"/>
+      <stop offset="100%" stop-color="#0E3954"/>
+    </linearGradient>
+    <radialGradient id="glowGreen" cx="82%" cy="72%" r="42%">
+      <stop offset="0%" stop-color="#55B848" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#55B848" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="420" fill="url(#bg3)"/>
+  <rect width="1440" height="420" fill="url(#glowGreen)"/>
+
+  <!-- Subtle globe & cross-border rings on right -->
+  <g transform="translate(1090, 210)" fill="none" stroke="#FFFFFF" stroke-opacity="0.14">
+    <circle r="175" stroke-width="1.5"/>
+    <circle r="128" stroke-width="1.2"/>
+    <ellipse rx="175" ry="62" stroke-width="1.2"/>
+    <ellipse rx="62" ry="175" stroke-width="1.2"/>
+    <line x1="-175" y1="0" x2="175" y2="0" stroke-width="1"/>
+    <line x1="0" y1="-175" x2="0" y2="175" stroke-width="1"/>
+  </g>
+  <g fill="#DCB84F">
+    <circle cx="1090" cy="210" r="7"/>
+    <circle cx="1010" cy="145" r="5" fill="#55B848"/>
+    <circle cx="1175" cy="160" r="5" fill="#F37920"/>
+    <circle cx="1152" cy="272" r="5" fill="#DCB84F"/>
+  </g>
+  <g stroke="#DCB84F" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.7" fill="none">
+    <path d="M 1090 210 Q 1050 160 1010 145"/>
+    <path d="M 1090 210 Q 1135 168 1175 160"/>
+    <path d="M 1090 210 Q 1126 245 1152 272"/>
+  </g>
+
+  <!-- Left headline block -->
+  <g transform="translate(88, 92)">
+    <rect x="0" y="0" width="82" height="4" fill="#55B848" rx="2"/>
+    <text x="0" y="34" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#DCB84F" letter-spacing="2.4">START-UPS &#8226; FEMA &#8226; INTERNATIONAL TAX</text>
+    <text x="0" y="92" font-family="Georgia, serif" font-size="48" font-weight="700" fill="#FFFFFF">Advisory Across</text>
+    <text x="0" y="148" font-family="Georgia, serif" font-size="48" font-weight="700" fill="#FFFFFF">Borders &amp; Growth Stages</text>
+    <text x="0" y="196" font-family="'Segoe UI', Arial, sans-serif" font-size="19" fill="#E2E8F0">Business incorporation, licenses, secretarial compliances,</text>
+    <text x="0" y="224" font-family="'Segoe UI', Arial, sans-serif" font-size="19" fill="#E2E8F0">Transfer Pricing, DTAA, POEM, and FEMA advisory.</text>
+  </g>
+</svg>

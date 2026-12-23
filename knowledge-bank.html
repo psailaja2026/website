@@ -24,26 +24,50 @@
   </div>
 
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html">
-        <img class="brand-logo" src="assets/images/ca-logo.svg" alt="CA India" />
-        <span class="brand-text">
-          <span class="brand-name">P Sailaja &amp; Associates</span>
-          <span class="brand-sub">Chartered Accountants</span>
-        </span>
-      </a>
-      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-      </button>
-      <nav class="main-nav" aria-label="Primary">
-        <a class="nav-link" href="index.html">Home</a>
-        <a class="nav-link" href="about.html">About Us</a>
-        <a class="nav-link" href="team.html">Team</a>
-        <a class="nav-link" href="services.html">Services</a>
-        <a class="nav-link" href="clients.html">Clients</a>
-        <a class="nav-link active" href="knowledge-bank.html">Knowledge Bank</a>
-        <a class="nav-link nav-cta" href="contact.html">Contact Us</a>
-      </nav>
+    <div class="masthead">
+      <div class="container masthead-inner">
+        <a class="brand" href="index.html" aria-label="P Sailaja &amp; Associates Home">
+          <img class="brand-logo" src="assets/images/ca-logo.svg" alt="CA India" />
+          <span class="brand-text">
+            <span class="brand-name">P Sailaja &amp; Associates</span>
+            <span class="brand-sub">Chartered Accountants</span>
+          </span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="navbar-row">
+      <div class="container navbar-inner">
+        <nav class="main-nav" aria-label="Primary">
+          <div class="nav-item"><a class="nav-link" href="index.html">Home</a></div>
+          <div class="nav-item"><a class="nav-link" href="about.html">About Us</a></div>
+          <div class="nav-item"><a class="nav-link" href="team.html">Team</a></div>
+          <div class="nav-item has-dropdown">
+            <a class="nav-link" href="services.html">Services <span class="nav-caret">&#9662;</span></a>
+            <div class="nav-dropdown" role="menu">
+              <a href="services.html#startup">1. Start Up Services</a>
+              <a href="services.html#audit">2. Audit &amp; Accounting Support</a>
+              <a href="services.html#transaction">3. Transaction Support Services</a>
+              <a href="services.html#internal-audit">4. Internal Audit &amp; Related</a>
+              <a href="services.html#domestic-tax">5. Domestic Taxation Services</a>
+              <a href="services.html#secretarial">6. Secretarial &amp; Statutory</a>
+              <a href="services.html#international-tax">7. Foreign Investments &amp; Intl. Tax</a>
+            </div>
+          </div>
+          <div class="nav-item"><a class="nav-link" href="clients.html">Major Clients</a></div>
+          <div class="nav-item has-dropdown">
+            <a class="nav-link active" href="knowledge-bank.html">Knowledge Bank <span class="nav-caret">&#9662;</span></a>
+            <div class="nav-dropdown" role="menu">
+              <a href="knowledge-bank.html">Tax &amp; Financial Calculators</a>
+              <a href="knowledge-bank.html#official-portals">Official Statutory Portals</a>
+            </div>
+          </div>
+          <div class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></div>
+        </nav>
+      </div>
     </div>
   </header>
 
@@ -293,7 +317,7 @@
         <div class="section-header">
           <span class="eyebrow">Regulatory Reference</span>
           <div class="gold-rule"></div>
-          <h2>Useful Official Portals</h2>
+          <h2 id="official-portals" style="scroll-margin-top: 130px;">Useful Official Portals</h2>
           <p>Direct links to primary Indian tax, corporate, regulatory, and statutory portals.</p>
         </div>
 

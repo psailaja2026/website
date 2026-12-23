@@ -1,11 +1,11 @@
 /* ==========================================================================
-   P Sailaja & Associates — Shared Interactions & ICAI Disclaimer
+   P Sailaja & Associates — Shared Interactions, Carousel & ICAI Disclaimer
    ========================================================================== */
 
 (function () {
   "use strict";
 
-  // 1. Mobile Navigation Drawer
+  // 1. Mobile Navigation Drawer & Dropdown Toggles
   const navToggle = document.querySelector(".nav-toggle");
   const mainNav = document.querySelector(".main-nav");
   if (navToggle && mainNav) {
@@ -14,7 +14,20 @@
       navToggle.setAttribute("aria-expanded", String(isOpen));
     });
 
+    mainNav.querySelectorAll(".nav-item.has-dropdown > .nav-link").forEach((trigger) => {
+      trigger.addEventListener("click", (e) => {
+        if (window.innerWidth <= 860 || trigger.tagName === "BUTTON") {
+          e.preventDefault();
+          const item = trigger.closest(".nav-item");
+          if (item) item.classList.toggle("open");
+        }
+      });
+    });
+
     mainNav.querySelectorAll("a").forEach((link) => {
+      if (link.parentElement.classList.contains("has-dropdown") && window.innerWidth <= 860) {
+        return;
+      }
       link.addEventListener("click", () => {
         mainNav.classList.remove("open");
         navToggle.setAttribute("aria-expanded", "false");
@@ -22,13 +35,52 @@
     });
   }
 
-  // 2. Dynamic Copyright Year
+  // 2. Hero Banner Carousel
+  const carousel = document.getElementById("hero-carousel");
+  if (carousel) {
+    const slides = Array.from(carousel.querySelectorAll(".carousel-slide"));
+    const dots = Array.from(carousel.querySelectorAll(".carousel-dot"));
+    const prevBtn = carousel.querySelector(".carousel-prev");
+    const nextBtn = carousel.querySelector(".carousel-next");
+    let current = 0;
+    let timer = null;
+
+    function goTo(index) {
+      current = (index + slides.length) % slides.length;
+      slides.forEach((s, i) => s.classList.toggle("active", i === current));
+      dots.forEach((d, i) => d.classList.toggle("active", i === current));
+    }
+
+    function startAuto() {
+      stopAuto();
+      timer = window.setInterval(() => goTo(current + 1), 5500);
+    }
+
+    function stopAuto() {
+      if (timer) {
+        window.clearInterval(timer);
+        timer = null;
+      }
+    }
+
+    if (prevBtn) prevBtn.addEventListener("click", () => { goTo(current - 1); startAuto(); });
+    if (nextBtn) nextBtn.addEventListener("click", () => { goTo(current + 1); startAuto(); });
+    dots.forEach((dot, i) => {
+      dot.addEventListener("click", () => { goTo(i); startAuto(); });
+    });
+
+    carousel.addEventListener("mouseenter", stopAuto);
+    carousel.addEventListener("mouseleave", startAuto);
+    if (slides.length > 1) startAuto();
+  }
+
+  // 3. Dynamic Copyright Year
   const yearEl = document.getElementById("current-year");
   if (yearEl) {
     yearEl.textContent = String(new Date().getFullYear());
   }
 
-  // 3. ICAI Website Disclaimer Modal (aligned with ICAI guidelines)
+  // 4. ICAI Website Disclaimer Modal (aligned with ICAI guidelines)
   const STORAGE_KEY = "psa_icai_disclaimer_accepted";
   const overlay = document.getElementById("icai-disclaimer");
   const acceptBtn = document.getElementById("disclaimer-accept");
@@ -74,7 +126,7 @@
     });
   });
 
-  // 4. Static Contact Form -> Clean mailto handoff (no fake server submission)
+  // 5. Static Contact Form -> Clean mailto handoff (no fake server submission)
   const contactForm = document.getElementById("contact-form");
   if (contactForm) {
     contactForm.addEventListener("submit", (e) => {

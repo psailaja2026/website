@@ -11,7 +11,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
@@ -36,53 +36,168 @@
     </div>
   </div>
 
-  <!-- Main Header -->
+  <!-- Centered Masthead & Hairline Navigation Bar -->
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="P Sailaja &amp; Associates Home">
-        <img class="brand-logo" src="assets/images/ca-logo.svg" alt="CA India" />
-        <span class="brand-text">
-          <span class="brand-name">P Sailaja &amp; Associates</span>
-          <span class="brand-sub">Chartered Accountants</span>
-        </span>
-      </a>
+    <div class="masthead">
+      <div class="container masthead-inner">
+        <a class="brand" href="index.html" aria-label="P Sailaja &amp; Associates Home">
+          <img class="brand-logo" src="assets/images/ca-logo.svg" alt="CA India" />
+          <span class="brand-text">
+            <span class="brand-name">P Sailaja &amp; Associates</span>
+            <span class="brand-sub">Chartered Accountants</span>
+          </span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
 
-      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-      </button>
-
-      <nav class="main-nav" aria-label="Primary">
-        <a class="nav-link active" href="index.html">Home</a>
-        <a class="nav-link" href="about.html">About Us</a>
-        <a class="nav-link" href="team.html">Team</a>
-        <a class="nav-link" href="services.html">Services</a>
-        <a class="nav-link" href="clients.html">Clients</a>
-        <a class="nav-link" href="knowledge-bank.html">Knowledge Bank</a>
-        <a class="nav-link nav-cta" href="contact.html">Contact Us</a>
-      </nav>
+    <div class="navbar-row">
+      <div class="container navbar-inner">
+        <nav class="main-nav" aria-label="Primary">
+          <div class="nav-item"><a class="nav-link active" href="index.html">Home</a></div>
+          <div class="nav-item"><a class="nav-link" href="about.html">About Us</a></div>
+          <div class="nav-item"><a class="nav-link" href="team.html">Team</a></div>
+          <div class="nav-item has-dropdown">
+            <a class="nav-link" href="services.html">Services <span class="nav-caret">&#9662;</span></a>
+            <div class="nav-dropdown" role="menu">
+              <a href="services.html#startup">1. Start Up Services</a>
+              <a href="services.html#audit">2. Audit &amp; Accounting Support</a>
+              <a href="services.html#transaction">3. Transaction Support Services</a>
+              <a href="services.html#internal-audit">4. Internal Audit &amp; Related</a>
+              <a href="services.html#domestic-tax">5. Domestic Taxation Services</a>
+              <a href="services.html#secretarial">6. Secretarial &amp; Statutory</a>
+              <a href="services.html#international-tax">7. Foreign Investments &amp; Intl. Tax</a>
+            </div>
+          </div>
+          <div class="nav-item"><a class="nav-link" href="clients.html">Major Clients</a></div>
+          <div class="nav-item has-dropdown">
+            <a class="nav-link" href="knowledge-bank.html">Knowledge Bank <span class="nav-caret">&#9662;</span></a>
+            <div class="nav-dropdown" role="menu">
+              <a href="knowledge-bank.html">Tax &amp; Financial Calculators</a>
+              <a href="knowledge-bank.html#official-portals">Official Statutory Portals</a>
+            </div>
+          </div>
+          <div class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></div>
+        </nav>
+      </div>
     </div>
   </header>
 
   <main>
-    <!-- Hero Section -->
-    <section class="hero">
-      <img class="hero-bg" src="assets/images/hero-pattern.svg" alt="" aria-hidden="true" />
-      <div class="container hero-content">
-        <div class="hero-eyebrow">Established 2016 &bull; Navi Mumbai</div>
-        <h1>P Sailaja &amp; Associates</h1>
-        <p class="hero-tagline">&ldquo;Helping you stay ahead&hellip;&rdquo;</p>
-        <p class="hero-lead">
-          A Chartered Accountancy firm committed to quality services in Audit, Taxation, and Corporate Consultancy — built on the highest standards of professional ethics, trustworthiness, and excellence.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="services.html">Explore Our Services</a>
-          <a class="btn btn-outline-light" href="contact.html">Get in Touch</a>
+    <!-- Hero Banner Carousel -->
+    <section class="banner-carousel" id="hero-carousel" aria-label="Firm Highlights">
+      <div class="carousel-track">
+        <div class="carousel-slide active">
+          <img src="assets/images/banner-gst.svg" alt="GST and Domestic Taxation Services — P Sailaja &amp; Associates" />
         </div>
+        <div class="carousel-slide">
+          <img src="assets/images/banner-audit.svg" alt="Audit, Assurance and Corporate Governance — P Sailaja &amp; Associates" />
+        </div>
+        <div class="carousel-slide">
+          <img src="assets/images/banner-advisory.svg" alt="Start-Ups, FEMA and International Taxation Advisory" />
+        </div>
+      </div>
+      <button class="carousel-btn carousel-prev" type="button" aria-label="Previous slide">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <button class="carousel-btn carousel-next" type="button" aria-label="Next slide">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+      <div class="carousel-dots" aria-label="Slide selector">
+        <button class="carousel-dot active" type="button" aria-label="Slide 1"></button>
+        <button class="carousel-dot" type="button" aria-label="Slide 2"></button>
+        <button class="carousel-dot" type="button" aria-label="Slide 3"></button>
+      </div>
+    </section>
+
+    <!-- Important Dates Scrolling Ticker -->
+    <div class="ticker-bar" aria-label="Important Statutory Due Dates">
+      <div class="container ticker-inner">
+        <div class="ticker-label">Important Dates :</div>
+        <div class="ticker-viewport">
+          <div class="ticker-track">
+            <span class="ticker-item">&rsaquo; <strong>TDS / TCS Deposit:</strong> 7th of every following month</span>
+            <span class="ticker-item">&rsaquo; <strong>GSTR-1 (Monthly):</strong> 11th of every following month</span>
+            <span class="ticker-item">&rsaquo; <strong>PF &amp; ESIC Payment:</strong> 15th of every following month</span>
+            <span class="ticker-item">&rsaquo; <strong>GSTR-3B (Monthly):</strong> 20th of every following month</span>
+            <span class="ticker-item">&rsaquo; <strong>GST under QRMP Scheme (PMT-06):</strong> 25th of following month</span>
+            <span class="ticker-item">&rsaquo; <strong>Advance Tax Installments:</strong> 15 Jun &bull; 15 Sep &bull; 15 Dec &bull; 15 Mar</span>
+            <!-- Duplicate track for seamless loop -->
+            <span class="ticker-item">&rsaquo; <strong>TDS / TCS Deposit:</strong> 7th of every following month</span>
+            <span class="ticker-item">&rsaquo; <strong>GSTR-1 (Monthly):</strong> 11th of every following month</span>
+            <span class="ticker-item">&rsaquo; <strong>PF &amp; ESIC Payment:</strong> 15th of every following month</span>
+            <span class="ticker-item">&rsaquo; <strong>GSTR-3B (Monthly):</strong> 20th of every following month</span>
+            <span class="ticker-item">&rsaquo; <strong>GST under QRMP Scheme (PMT-06):</strong> 25th of following month</span>
+            <span class="ticker-item">&rsaquo; <strong>Advance Tax Installments:</strong> 15 Jun &bull; 15 Sep &bull; 15 Dec &bull; 15 Mar</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Welcome + What's New Two-Column Section -->
+    <section class="section">
+      <div class="container welcome-grid">
+        <div>
+          <div class="welcome-heading">
+            <p class="welcome-kicker">Welcome to</p>
+            <h1>P Sailaja &amp; Associates</h1>
+            <p class="welcome-tagline">&ldquo;Helping you stay ahead&hellip;&rdquo;</p>
+          </div>
+          <p>
+            <strong>P Sailaja &amp; Associates</strong>, established in the year 2016, is a Chartered Accountancy firm in the field of Audit, Taxation, and Corporate Consultancy. Our firm aims at providing quality services to clients and maintaining the highest standard of professional ethics and trustworthiness. Our most valued principle is an uncompromising commitment to professional excellence.
+          </p>
+          <p>
+            Based in Kharghar, Navi Mumbai, our firm is led by senior Chartered Accountants with diverse experience spanning over 65 years combined — including leadership roles at Reliance Industries Ltd (formerly IPCL) and Nuclear Power Corporation of India Ltd (Department of Atomic Energy).
+          </p>
+          <div style="margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: 0.85rem;">
+            <a class="btn btn-navy" href="about.html">About the Firm</a>
+            <a class="btn btn-outline-navy" href="team.html">Meet Our Partners</a>
+            <a class="btn btn-outline-navy" href="services.html">All 7 Services</a>
+          </div>
+        </div>
+
+        <aside class="whats-new-box" aria-label="What's New and Quick Resources">
+          <div class="whats-new-head">What&rsquo;s New</div>
+          <ul class="whats-new-list">
+            <li>
+              <a href="knowledge-bank.html">
+                <span class="whats-new-date">Calculator</span>
+                FY 2026&ndash;27 New Tax Regime Estimator (with ₹75,000 Std. Deduction &amp; 87A Rebate)
+              </a>
+            </li>
+            <li>
+              <a href="knowledge-bank.html">
+                <span class="whats-new-date">Utility</span>
+                Interactive GST Calculator (CGST + SGST / IGST, Inclusive &amp; Exclusive)
+              </a>
+            </li>
+            <li>
+              <a href="services.html#international-tax">
+                <span class="whats-new-date">Advisory</span>
+                Foreign Investments, FEMA, Transfer Pricing &amp; DTAA Compliance Support
+              </a>
+            </li>
+            <li>
+              <a href="services.html#startup">
+                <span class="whats-new-date">Start-Ups</span>
+                Company / LLP Incorporation, GST, PAN, TAN, Payroll &amp; Accounting Setup
+              </a>
+            </li>
+            <li>
+              <a href="knowledge-bank.html#official-portals">
+                <span class="whats-new-date">Quick Links</span>
+                Official Portals: Income Tax, GST, MCA, ICAI, RBI, SEBI, EPFO &amp; ESIC
+              </a>
+            </li>
+          </ul>
+        </aside>
       </div>
     </section>
 
     <!-- Firm Highlights Strip -->
-    <div class="stats-strip">
+    <div class="stats-strip" style="border-top: 1px solid var(--slate-200);">
       <div class="container">
         <div class="stats-grid">
           <div class="stat-item">
@@ -94,7 +209,7 @@
             <span class="stat-label">Combined Partner Experience</span>
           </div>
           <div class="stat-item">
-            <span class="stat-value">7 Core</span>
+            <span class="stat-value">7</span>
             <span class="stat-label">Service Verticals</span>
           </div>
           <div class="stat-item">
@@ -104,45 +219,6 @@
         </div>
       </div>
     </div>
-
-    <!-- Welcome / Overview -->
-    <section class="section">
-      <div class="container split-grid">
-        <div>
-          <span class="eyebrow">Welcome to Our Firm</span>
-          <div class="gold-rule"></div>
-          <h2 style="font-size: clamp(1.7rem, 2.8vw, 2.2rem);">Uncompromising Commitment to Professional Excellence</h2>
-          <p>
-            <strong>P Sailaja &amp; Associates</strong>, established in the year 2016, is a Chartered Accountancy firm operating in the fields of Audit, Taxation, and Corporate Consultancy.
-          </p>
-          <p>
-            Led by partners with decades of leadership experience across premier corporate institutions — including Reliance Industries Ltd (formerly IPCL) and Nuclear Power Corporation of India Ltd (Dept. of Atomic Energy) — we bring practical, governance-first clarity to businesses ranging from start-ups to multinational enterprises.
-          </p>
-          <div style="margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: 0.85rem;">
-            <a class="btn btn-navy" href="about.html">About the Firm</a>
-            <a class="btn btn-outline-navy" href="team.html">Meet the Partners</a>
-          </div>
-        </div>
-
-        <aside class="callout-panel">
-          <h3>Our Guiding Principles</h3>
-          <ul class="pillar-list">
-            <li>
-              <span class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
-              <span><strong>Professional Ethics &amp; Integrity</strong> — Upholding the highest standards of trustworthiness in every engagement.</span>
-            </li>
-            <li>
-              <span class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span><strong>Quality-Driven Execution</strong> — Rigorous audit, tax, and compliance reviews rooted in practical corporate expertise.</span>
-            </li>
-            <li>
-              <span class="pillar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
-              <span><strong>Long-Term Advisory Mindset</strong> — Partnering closely with clients to strengthen governance and stay ahead of regulatory change.</span>
-            </li>
-          </ul>
-        </aside>
-      </div>
-    </section>
 
     <!-- Core Services Overview -->
     <section class="section section-alt">
@@ -341,7 +417,7 @@
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About Us</a></li>
             <li><a href="team.html">Our Partners</a></li>
-            <li><a href="clients.html">Clients &amp; Sectors</a></li>
+            <li><a href="clients.html">Major Clients</a></li>
             <li><a href="knowledge-bank.html">Knowledge Bank</a></li>
             <li><a href="contact.html">Contact Us</a></li>
           </ul>
