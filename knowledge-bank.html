@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Knowledge Bank &amp; Calculators | P Sailaja &amp; Associates</title>
+  <meta name="description" content="Interactive GST, Income Tax (FY 2026-27 New Regime), EMI, HRA, and Net Worth calculators plus official Indian statutory portal links." />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-items">
+        <a class="topbar-item" href="tel:+919987577306"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.46-1.2a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92z"/></svg>+91 9987577306</a>
+        <a class="topbar-item" href="mailto:audit.psailaja@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>audit.psailaja@gmail.com</a>
+        <span class="topbar-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Kharghar, Navi Mumbai</span>
+      </div>
+      <div class="topbar-tagline">Helping you stay ahead&hellip;</div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">PSA</span>
+        <span class="brand-text">
+          <span class="brand-name">P Sailaja &amp; Associates</span>
+          <span class="brand-sub">Chartered Accountants</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <nav class="main-nav" aria-label="Primary">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About Us</a>
+        <a class="nav-link" href="team.html">Team</a>
+        <a class="nav-link" href="services.html">Services</a>
+        <a class="nav-link" href="clients.html">Clients</a>
+        <a class="nav-link active" href="knowledge-bank.html">Knowledge Bank</a>
+        <a class="nav-link nav-cta" href="contact.html">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Knowledge Bank</span></nav>
+        <h1>Knowledge Bank &amp; Utilities</h1>
+        <p>Handy financial and tax calculators alongside quick access to official statutory and regulatory portals in India.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Interactive Tools</span>
+          <div class="gold-rule"></div>
+          <h2>Tax &amp; Financial Calculators</h2>
+          <p>Select a tool below for instant illustrative calculations performed privately in your browser.</p>
+        </div>
+
+        <div class="calc-tabs" role="tablist" aria-label="Calculators">
+          <button class="calc-tab active" type="button" role="tab" aria-selected="true" data-tab="gst">GST Calculator</button>
+          <button class="calc-tab" type="button" role="tab" aria-selected="false" data-tab="tax">Income Tax Estimator</button>
+          <button class="calc-tab" type="button" role="tab" aria-selected="false" data-tab="emi">Loan / EMI Calculator</button>
+          <button class="calc-tab" type="button" role="tab" aria-selected="false" data-tab="hra">HRA Calculator</button>
+          <button class="calc-tab" type="button" role="tab" aria-selected="false" data-tab="networth">Net Worth Calculator</button>
+        </div>
+
+        <!-- 1. GST Calculator -->
+        <div class="calc-panel active" id="panel-gst" role="tabpanel">
+          <div class="calc-grid">
+            <div class="form-grid">
+              <h3>GST Calculator</h3>
+              <div class="form-group">
+                <label for="gst-amount">Amount (&#8377;)</label>
+                <input class="form-control" id="gst-amount" type="number" min="0" step="any" value="10000" />
+              </div>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="gst-rate">GST Rate (%)</label>
+                  <select class="form-control" id="gst-rate">
+                    <option value="0">0%</option>
+                    <option value="5">5%</option>
+                    <option value="12">12%</option>
+                    <option value="18" selected>18%</option>
+                    <option value="28">28%</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="gst-mode">Calculation Mode</label>
+                  <select class="form-control" id="gst-mode">
+                    <option value="exclusive" selected>Add GST (Exclusive)</option>
+                    <option value="inclusive">Remove GST (Inclusive)</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="gst-supply">Type of Supply</label>
+                <select class="form-control" id="gst-supply">
+                  <option value="intra" selected>Intra-State (CGST + SGST)</option>
+                  <option value="inter">Inter-State (IGST)</option>
+                </select>
+              </div>
+              <p class="calc-note">Illustrative utility only. Always verify applicable HSN/SAC rates and place-of-supply rules before invoicing.</p>
+            </div>
+            <div class="calc-result">
+              <h4>Calculated Summary</h4>
+              <div class="result-main" id="gst-total-out">&#8377;11,800.00</div>
+              <div class="result-sub">Total Invoice Value</div>
+              <ul class="result-rows">
+                <li><span>Taxable Value</span><strong id="gst-base-out">&#8377;10,000.00</strong></li>
+                <li><span>Total GST</span><strong id="gst-tax-out">&#8377;1,800.00</strong></li>
+                <li><span id="gst-split-label">CGST (9%) + SGST (9%)</span><strong id="gst-split-out">&#8377;900.00 + &#8377;900.00</strong></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Income Tax Estimator -->
+        <div class="calc-panel" id="panel-tax" role="tabpanel">
+          <div class="calc-grid">
+            <div class="form-grid">
+              <h3>Income Tax Estimator (FY 2026&ndash;27 New Regime)</h3>
+              <div class="form-group">
+                <label for="tax-gross">Annual Gross Income (&#8377;)</label>
+                <input class="form-control" id="tax-gross" type="number" min="0" step="1000" value="1275000" />
+              </div>
+              <div class="form-group">
+                <label for="tax-type">Taxpayer Profile</label>
+                <select class="form-control" id="tax-type">
+                  <option value="salaried" selected>Salaried / Pensioner (&#8377;75,000 Standard Deduction)</option>
+                  <option value="other">Other Resident Individual (No Standard Deduction)</option>
+                </select>
+              </div>
+              <p class="calc-note">
+                Based on default New Tax Regime slabs for FY 2026&ndash;27 (AY 2027&ndash;28), including Section 87A rebate up to &#8377;60,000 for taxable income up to &#8377;12,00,000, marginal relief, and 4% Health &amp; Education Cess. Excludes surcharge (above &#8377;50 lakh) and special-rate capital gains. Consult a Chartered Accountant before filing.
+              </p>
+            </div>
+            <div class="calc-result">
+              <h4>Estimated Tax Payable</h4>
+              <div class="result-main" id="tax-total-out">&#8377;0</div>
+              <div class="result-sub">Net Annual Tax (incl. 4% Cess)</div>
+              <ul class="result-rows">
+                <li><span>Standard Deduction</span><strong id="tax-std-out">&#8377;75,000</strong></li>
+                <li><span>Net Taxable Income</span><strong id="tax-taxable-out">&#8377;12,00,000</strong></li>
+                <li><span>Slab Tax</span><strong id="tax-slab-out">&#8377;60,000</strong></li>
+                <li><span>87A Rebate / Marginal Relief</span><strong id="tax-rebate-out">&#8377;60,000</strong></li>
+                <li><span>Health &amp; Education Cess (4%)</span><strong id="tax-cess-out">&#8377;0</strong></li>
+                <li><span>Effective Tax Rate</span><strong id="tax-eff-out">0.00%</strong></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. EMI Calculator -->
+        <div class="calc-panel" id="panel-emi" role="tabpanel">
+          <div class="calc-grid">
+            <div class="form-grid">
+              <h3>Loan / EMI Calculator</h3>
+              <div class="form-group">
+                <label for="emi-principal">Loan Amount (&#8377;)</label>
+                <input class="form-control" id="emi-principal" type="number" min="0" step="10000" value="2500000" />
+              </div>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="emi-rate">Annual Interest Rate (%)</label>
+                  <input class="form-control" id="emi-rate" type="number" min="0" max="50" step="0.1" value="8.5" />
+                </div>
+                <div class="form-group">
+                  <label for="emi-years">Tenure (Years)</label>
+                  <input class="form-control" id="emi-years" type="number" min="1" max="40" step="1" value="20" />
+                </div>
+              </div>
+              <p class="calc-note">Assumes a fixed interest rate with monthly reducing-balance compounding. Useful for home loans, auto loans, and term loans.</p>
+            </div>
+            <div class="calc-result">
+              <h4>Monthly Repayment</h4>
+              <div class="result-main" id="emi-monthly-out">&#8377;21,696</div>
+              <div class="result-sub">Estimated Monthly EMI</div>
+              <ul class="result-rows">
+                <li><span>Principal Amount</span><strong id="emi-principal-out">&#8377;25,00,000</strong></li>
+                <li><span>Total Interest Payable</span><strong id="emi-interest-out">&#8377;27,06,939</strong></li>
+                <li><span>Total Payment</span><strong id="emi-total-out">&#8377;52,06,939</strong></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. HRA Calculator -->
+        <div class="calc-panel" id="panel-hra" role="tabpanel">
+          <div class="calc-grid">
+            <div class="form-grid">
+              <h3>HRA Exemption Calculator (Old Tax Regime)</h3>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="hra-basic">Annual Basic + DA (&#8377;)</label>
+                  <input class="form-control" id="hra-basic" type="number" min="0" step="1000" value="600000" />
+                </div>
+                <div class="form-group">
+                  <label for="hra-received">Annual HRA Received (&#8377;)</label>
+                  <input class="form-control" id="hra-received" type="number" min="0" step="1000" value="240000" />
+                </div>
+              </div>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="hra-rent">Annual Rent Paid (&#8377;)</label>
+                  <input class="form-control" id="hra-rent" type="number" min="0" step="1000" value="216000" />
+                </div>
+                <div class="form-group">
+                  <label for="hra-metro">Residing in Metro City?</label>
+                  <select class="form-control" id="hra-metro">
+                    <option value="yes" selected>Yes (50% of Basic + DA)</option>
+                    <option value="no">No (40% of Basic + DA)</option>
+                  </select>
+                </div>
+              </div>
+              <p class="calc-note">Note: HRA exemption under Section 10(13A) is available only under the Old Tax Regime, subject to applicable conditions.</p>
+            </div>
+            <div class="calc-result">
+              <h4>Exempt HRA Amount</h4>
+              <div class="result-main" id="hra-exempt-out">&#8377;1,56,000</div>
+              <div class="result-sub">Minimum of the three conditions</div>
+              <ul class="result-rows">
+                <li><span>Actual HRA Received</span><strong id="hra-rule1-out">&#8377;2,40,000</strong></li>
+                <li><span>Rent Paid &minus; 10% Basic</span><strong id="hra-rule2-out">&#8377;1,56,000</strong></li>
+                <li><span>50% / 40% of Basic + DA</span><strong id="hra-rule3-out">&#8377;3,00,000</strong></li>
+                <li><span>Taxable HRA</span><strong id="hra-taxable-out">&#8377;84,000</strong></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Net Worth Calculator -->
+        <div class="calc-panel" id="panel-networth" role="tabpanel">
+          <div class="calc-grid">
+            <div class="form-grid">
+              <h3>Net Worth Calculator</h3>
+              <h4 style="margin-bottom: 0; font-size: 0.9rem; color: var(--gold-600);">Assets (&#8377;)</h4>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="nw-cash">Cash &amp; Bank Balances</label>
+                  <input class="form-control" id="nw-cash" type="number" min="0" value="500000" />
+                </div>
+                <div class="form-group">
+                  <label for="nw-inv">Investments &amp; Mutual Funds</label>
+                  <input class="form-control" id="nw-inv" type="number" min="0" value="1500000" />
+                </div>
+                <div class="form-group">
+                  <label for="nw-prop">Real Estate / Property</label>
+                  <input class="form-control" id="nw-prop" type="number" min="0" value="6000000" />
+                </div>
+                <div class="form-group">
+                  <label for="nw-other-a">Other Assets</label>
+                  <input class="form-control" id="nw-other-a" type="number" min="0" value="300000" />
+                </div>
+              </div>
+              <h4 style="margin-bottom: 0; font-size: 0.9rem; color: var(--gold-600);">Liabilities (&#8377;)</h4>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="nw-loans">Loans &amp; Mortgages</label>
+                  <input class="form-control" id="nw-loans" type="number" min="0" value="2000000" />
+                </div>
+                <div class="form-group">
+                  <label for="nw-other-l">Other Liabilities / Dues</label>
+                  <input class="form-control" id="nw-other-l" type="number" min="0" value="100000" />
+                </div>
+              </div>
+            </div>
+            <div class="calc-result">
+              <h4>Net Worth Summary</h4>
+              <div class="result-main" id="nw-total-out">&#8377;62,00,000</div>
+              <div class="result-sub">Total Assets minus Total Liabilities</div>
+              <ul class="result-rows">
+                <li><span>Total Assets</span><strong id="nw-assets-out">&#8377;83,00,000</strong></li>
+                <li><span>Total Liabilities</span><strong id="nw-liab-out">&#8377;21,00,000</strong></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Useful Statutory Links -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Regulatory Reference</span>
+          <div class="gold-rule"></div>
+          <h2>Useful Official Portals</h2>
+          <p>Direct links to primary Indian tax, corporate, regulatory, and statutory portals.</p>
+        </div>
+
+        <div class="links-grid">
+          <a class="portal-link" href="https://www.incometax.gov.in/" target="_blank" rel="noopener noreferrer">
+            <div>Income Tax Portal<span>e-Filing &amp; PAN Services</span></div> &nearr;
+          </a>
+          <a class="portal-link" href="https://www.gst.gov.in/" target="_blank" rel="noopener noreferrer">
+            <div>GST Portal<span>Returns, Payments &amp; Registration</span></div> &nearr;
+          </a>
+          <a class="portal-link" href="https://www.mca.gov.in/" target="_blank" rel="noopener noreferrer">
+            <div>MCA Portal<span>Company &amp; LLP Filings</span></div> &nearr;
+          </a>
+          <a class="portal-link" href="https://www.icai.org/" target="_blank" rel="noopener noreferrer">
+            <div>ICAI<span>Chartered Accountants of India</span></div> &nearr;
+          </a>
+          <a class="portal-link" href="https://www.rbi.org.in/" target="_blank" rel="noopener noreferrer">
+            <div>RBI<span>FEMA &amp; Banking Guidelines</span></div> &nearr;
+          </a>
+          <a class="portal-link" href="https://www.sebi.gov.in/" target="_blank" rel="noopener noreferrer">
+            <div>SEBI<span>Securities Market Regulator</span></div> &nearr;
+          </a>
+          <a class="portal-link" href="https://www.epfindia.gov.in/" target="_blank" rel="noopener noreferrer">
+            <div>EPFO<span>Provident Fund Services</span></div> &nearr;
+          </a>
+          <a class="portal-link" href="https://www.esic.gov.in/" target="_blank" rel="noopener noreferrer">
+            <div>ESIC<span>Employee State Insurance</span></div> &nearr;
+          </a>
+          <a class="portal-link" href="https://www.cbic.gov.in/" target="_blank" rel="noopener noreferrer">
+            <div>CBIC<span>Indirect Taxes &amp; Customs</span></div> &nearr;
+          </a>
+          <a class="portal-link" href="https://www.tdscpc.gov.in/" target="_blank" rel="noopener noreferrer">
+            <div>TRACES<span>TDS Reconciliation &amp; 26AS</span></div> &nearr;
+          </a>
+          <a class="portal-link" href="https://www.dgft.gov.in/" target="_blank" rel="noopener noreferrer">
+            <div>DGFT<span>Foreign Trade &amp; IEC</span></div> &nearr;
+          </a>
+          <a class="portal-link" href="https://udyamregistration.gov.in/" target="_blank" rel="noopener noreferrer">
+            <div>Udyam Registration<span>MSME Official Portal</span></div> &nearr;
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand-name">P Sailaja &amp; Associates</div>
+          <div class="footer-brand-sub">Chartered Accountants</div>
+          <p>Established in 2016, delivering audit, taxation, and corporate consultancy services with an uncompromising commitment to professional ethics and excellence.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="team.html">Our Partners</a></li>
+            <li><a href="clients.html">Clients &amp; Sectors</a></li>
+            <li><a href="knowledge-bank.html">Knowledge Bank</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Our Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#startup">Start Up Services</a></li>
+            <li><a href="services.html#audit">Audit &amp; Accounting Support</a></li>
+            <li><a href="services.html#transaction">Transaction Support Services</a></li>
+            <li><a href="services.html#internal-audit">Internal Audit Services</a></li>
+            <li><a href="services.html#domestic-tax">Domestic Taxation Services</a></li>
+            <li><a href="services.html#secretarial">Secretarial Compliances</a></li>
+            <li><a href="services.html#international-tax">International Taxation</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Office</h4>
+          <p style="margin-bottom: 0.65rem;">A 305, Arihant Abhilasha,<br />Sector 35H, Plot No - 10,<br />Kharghar, Navi Mumbai - 410210</p>
+          <p style="margin-bottom: 0.35rem;">Mobile: <a href="tel:+919987577306">+91 9987577306</a></p>
+          <p style="margin-bottom: 0;">Email: <a href="mailto:audit.psailaja@gmail.com">audit.psailaja@gmail.com</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year">2026</span> P Sailaja &amp; Associates, Chartered Accountants. All rights reserved.</span>
+        <span><a href="#" data-open-disclaimer>Website Disclaimer</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="disclaimer-overlay" id="icai-disclaimer" role="dialog" aria-modal="true" aria-labelledby="disclaimer-title">
+    <div class="disclaimer-modal">
+      <div class="disclaimer-head"><h3 id="disclaimer-title">Disclaimer &amp; Acknowledgement</h3></div>
+      <div class="disclaimer-body">
+        <p>As per the guidelines of the <strong>Institute of Chartered Accountants of India (ICAI)</strong>, Chartered Accountants are not permitted to solicit work or advertise their services through websites or any other medium.</p>
+        <p>This website of <strong>P Sailaja &amp; Associates</strong> is meant solely for informational purposes and for providing knowledge about our firm, partners, and areas of practice to those who seek it voluntarily.</p>
+        <p>By clicking <strong>&ldquo;I Agree&rdquo;</strong>, you acknowledge that the information provided on this website does not amount to advertising or solicitation, and that P Sailaja &amp; Associates does not accept responsibility for decisions taken solely on the basis of material contained herein.</p>
+      </div>
+      <div class="disclaimer-foot"><button class="btn btn-navy" id="disclaimer-accept" type="button">I Agree &amp; Enter Website</button></div>
+    </div>
+  </div>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/calculators.js"></script>
+</body>
+</html>

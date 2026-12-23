@@ -1,0 +1,6 @@
+# Ignore source presentation & OS metadata so they are not published publicly
+*.pptx
+*.ppt
+Thumbs.db
+.DS_Store
+desktop.ini
