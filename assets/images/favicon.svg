@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect width="64" height="64" rx="12" fill="#0F2942"/>
-  <rect x="4" y="4" width="56" height="56" rx="9" fill="none" stroke="#C59B27" stroke-width="1.5" stroke-opacity="0.7"/>
-  <text x="32" y="39" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#FFFFFF" letter-spacing="1">PSA</text>
-  <line x1="18" y1="45" x2="46" y2="45" stroke="#C59B27" stroke-width="2" stroke-linecap="round"/>
+  <rect width="64" height="64" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="7" y="40" font-family="'Segoe UI', Arial, sans-serif" font-size="25" font-weight="800" fill="#145886" letter-spacing="-0.8">CA</text>
+  <path d="M 41 29 L 47 35 L 59 17" fill="none" stroke="#F37920" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 42 35 L 48 41 L 60 23" fill="none" stroke="#55B848" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="11" y="53" font-family="'Segoe UI', Arial, sans-serif" font-size="8.5" font-weight="700" fill="#145886" letter-spacing="2.2">INDIA</text>
 </svg>

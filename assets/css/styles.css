@@ -202,20 +202,16 @@ ul {
   color: var(--navy-900);
 }
 
-.brand-mark {
-  width: 44px;
+.brand-logo {
   height: 44px;
-  border-radius: 8px;
-  background: var(--navy-900);
-  border: 1.5px solid var(--gold-500);
-  display: grid;
-  place-items: center;
-  color: var(--white);
-  font-family: var(--font-serif);
-  font-weight: 700;
-  font-size: 0.98rem;
-  letter-spacing: 0.06em;
-  box-shadow: var(--shadow-sm);
+  width: auto;
+  display: block;
+  background: var(--white);
+  flex-shrink: 0;
+}
+
+.brand-mark {
+  display: none;
 }
 
 .brand-text {
