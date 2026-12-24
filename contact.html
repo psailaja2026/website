@@ -19,7 +19,7 @@
         <a class="topbar-item" href="mailto:audit.psailaja@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>audit.psailaja@gmail.com</a>
         <span class="topbar-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Kharghar, Navi Mumbai</span>
       </div>
-      <div class="topbar-tagline">Helping you stay ahead&hellip;</div>
+      <div class="topbar-tagline">Chartered Accountants &bull; Est. 2016</div>
     </div>
   </div>
 
@@ -48,8 +48,8 @@
           <div class="nav-item has-dropdown">
             <a class="nav-link" href="services.html">Services <span class="nav-caret">&#9662;</span></a>
             <div class="nav-dropdown" role="menu">
-              <a href="services.html#startup">1. Start Up Services</a>
-              <a href="services.html#audit">2. Audit &amp; Accounting Support</a>
+              <a href="services.html#audit"><strong>1. Statutory Audit &amp; Assurance</strong></a>
+              <a href="services.html#startup">2. Start Up Services</a>
               <a href="services.html#transaction">3. Transaction Support Services</a>
               <a href="services.html#internal-audit">4. Internal Audit &amp; Related</a>
               <a href="services.html#domestic-tax">5. Domestic Taxation Services</a>
@@ -57,7 +57,7 @@
               <a href="services.html#international-tax">7. Foreign Investments &amp; Intl. Tax</a>
             </div>
           </div>
-          <div class="nav-item"><a class="nav-link" href="clients.html">Major Clients</a></div>
+          <div class="nav-item"><a class="nav-link" href="clients.html">Major Industries</a></div>
           <div class="nav-item has-dropdown">
             <a class="nav-link" href="knowledge-bank.html">Knowledge Bank <span class="nav-caret">&#9662;</span></a>
             <div class="nav-dropdown" role="menu">
@@ -123,28 +123,31 @@
 
         <div class="form-card">
           <h3 style="font-family: var(--font-serif); font-size: 1.35rem; margin-bottom: 0.35rem;">Send an Inquiry</h3>
-          <p style="font-size: 0.9rem; color: var(--slate-600); margin-bottom: 1.4rem;">Fill in the details below to draft an email directly to our office.</p>
+          <p style="font-size: 0.9rem; color: var(--slate-600); margin-bottom: 1.4rem;">Submit the form below and your inquiry will be emailed directly to <strong>audit.psailaja@gmail.com</strong>.</p>
 
-          <form id="contact-form" class="form-grid">
+          <form id="contact-form" class="form-grid" action="https://formsubmit.co/audit.psailaja@gmail.com" method="POST">
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_subject" value="New Website Inquiry — P Sailaja &amp; Associates" />
             <div class="form-group">
               <label for="cf-name">Full Name *</label>
-              <input class="form-control" id="cf-name" type="text" required placeholder="Your name" />
+              <input class="form-control" id="cf-name" name="Name" type="text" required placeholder="Your name" />
             </div>
             <div class="form-row-2">
               <div class="form-group">
                 <label for="cf-email">Email Address *</label>
-                <input class="form-control" id="cf-email" type="email" required placeholder="you@example.com" />
+                <input class="form-control" id="cf-email" name="email" type="email" required placeholder="you@example.com" />
               </div>
               <div class="form-group">
                 <label for="cf-phone">Phone Number</label>
-                <input class="form-control" id="cf-phone" type="tel" placeholder="+91 ..." />
+                <input class="form-control" id="cf-phone" name="Phone" type="tel" placeholder="+91 ..." />
               </div>
             </div>
             <div class="form-group">
               <label for="cf-service">Area of Inquiry</label>
-              <select class="form-control" id="cf-service">
+              <select class="form-control" id="cf-service" name="Service Area">
+                <option>Statutory Audit &amp; Accounting Support Services</option>
                 <option>Start Up Services</option>
-                <option>Audit &amp; Accounting Support Services</option>
                 <option>Transaction Support Services</option>
                 <option>Internal Audit &amp; Related Services</option>
                 <option>Domestic Taxation Services (GST / Direct Tax)</option>
@@ -155,11 +158,12 @@
             </div>
             <div class="form-group">
               <label for="cf-message">Message *</label>
-              <textarea class="form-control" id="cf-message" rows="4" required placeholder="How may we assist you?"></textarea>
+              <textarea class="form-control" id="cf-message" name="Message" rows="4" required placeholder="Enter your inquiry"></textarea>
             </div>
-            <button class="btn btn-navy" type="submit">Compose Email Inquiry</button>
+            <button class="btn btn-navy" id="cf-submit" type="submit">Send Inquiry</button>
+            <p class="calc-note" style="margin-top: 0.25rem;">Note: Please do not submit confidential financial documents, PANs, passwords, or sensitive client data through this form.</p>
           </form>
-          <div class="form-status" id="form-status" role="status"></div>
+          <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
         </div>
       </div>
     </section>
@@ -188,7 +192,7 @@
         <div class="footer-col">
           <div class="footer-brand-name">P Sailaja &amp; Associates</div>
           <div class="footer-brand-sub">Chartered Accountants</div>
-          <p>Established in 2016, delivering audit, taxation, and corporate consultancy services with an uncompromising commitment to professional ethics and excellence.</p>
+          <p>Established in 2016, practicing in statutory audit, assurance, taxation, and corporate consultancy in accordance with ICAI standards.</p>
         </div>
         <div class="footer-col">
           <h4>Quick Links</h4>
@@ -204,8 +208,8 @@
         <div class="footer-col">
           <h4>Our Services</h4>
           <ul class="footer-links">
+            <li><a href="services.html#audit">Statutory Audit &amp; Assurance</a></li>
             <li><a href="services.html#startup">Start Up Services</a></li>
-            <li><a href="services.html#audit">Audit &amp; Accounting Support</a></li>
             <li><a href="services.html#transaction">Transaction Support Services</a></li>
             <li><a href="services.html#internal-audit">Internal Audit Services</a></li>
             <li><a href="services.html#domestic-tax">Domestic Taxation Services</a></li>

@@ -1075,6 +1075,107 @@ ul {
   color: var(--gold-600);
 }
 
+/* ---------- Flagship Practice Highlight (Statutory Audit) ---------- */
+.flagship-card {
+  background: linear-gradient(118deg, #081a2c 0%, #0f3559 58%, #145886 100%);
+  color: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(197, 155, 39, 0.45);
+  border-left: 5px solid var(--gold-500);
+  border-radius: var(--radius-md);
+  padding: 2.2rem 2.25rem;
+  margin-bottom: 1.75rem;
+  box-shadow: var(--shadow-lg);
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 2.25rem;
+  align-items: center;
+}
+
+.flagship-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.28rem 0.78rem;
+  border-radius: 999px;
+  background: rgba(197, 155, 39, 0.2);
+  border: 1px solid rgba(220, 184, 79, 0.65);
+  color: var(--gold-400);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.flagship-badge-light {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.24rem 0.7rem;
+  border-radius: 999px;
+  background: var(--gold-100);
+  border: 1px solid rgba(197, 155, 39, 0.55);
+  color: var(--gold-600);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.flagship-card h3 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.38rem, 2.2vw, 1.72rem);
+  color: var(--white);
+  margin-bottom: 0.65rem;
+}
+
+.flagship-card p {
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 0.96rem;
+  margin-bottom: 1.35rem;
+}
+
+.flagship-list {
+  list-style: none;
+  display: grid;
+  gap: 0.7rem;
+  background: rgba(8, 21, 35, 0.34);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-sm);
+  padding: 1.25rem 1.35rem;
+}
+
+.flagship-list li {
+  position: relative;
+  padding-left: 1.5rem;
+  font-size: 0.92rem;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.flagship-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.48rem;
+  width: 10px;
+  height: 6px;
+  border-left: 2px solid var(--gold-400);
+  border-bottom: 2px solid var(--gold-400);
+  transform: rotate(-45deg);
+}
+
+.service-detail-card.is-flagship {
+  border-left: 5px solid var(--gold-500);
+  background: linear-gradient(180deg, #fffdf7 0%, #ffffff 90px);
+  box-shadow: var(--shadow-md);
+}
+
+.service-detail-card.is-flagship .service-badge {
+  background: var(--gold-500);
+  color: var(--navy-950);
+}
+
 /* ---------- Service Detail Blocks (services.html) ---------- */
 .services-layout {
   display: grid;
@@ -1670,6 +1771,18 @@ ul {
   display: block;
 }
 
+.form-status.success {
+  background: #edf8ee;
+  border-color: #9ed6a3;
+  color: #164e1e;
+}
+
+.form-status.error {
+  background: #fef2f2;
+  border-color: #f5b5b5;
+  color: #7f1d1d;
+}
+
 .map-frame {
   width: 100%;
   height: 360px;
@@ -1940,6 +2053,7 @@ ul {
   }
   .split-grid,
   .welcome-grid,
+  .flagship-card,
   .calc-grid,
   .cards-grid-2,
   .partner-card,

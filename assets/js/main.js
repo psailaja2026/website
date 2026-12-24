@@ -126,39 +126,80 @@
     });
   });
 
-  // 5. Static Contact Form -> Clean mailto handoff (no fake server submission)
+  // 5. Contact Form -> Direct delivery to audit.psailaja@gmail.com via FormSubmit AJAX
   const contactForm = document.getElementById("contact-form");
   if (contactForm) {
-    contactForm.addEventListener("submit", (e) => {
+    contactForm.addEventListener("submit", async (e) => {
       e.preventDefault();
+
+      const submitBtn = document.getElementById("cf-submit");
+      const status = document.getElementById("form-status");
       const name = document.getElementById("cf-name").value.trim();
       const email = document.getElementById("cf-email").value.trim();
       const phone = document.getElementById("cf-phone").value.trim();
       const service = document.getElementById("cf-service").value;
       const message = document.getElementById("cf-message").value.trim();
+      const honey = contactForm.querySelector('input[name="_honey"]');
 
-      const subject = encodeURIComponent(
-        `Inquiry: ${service} — ${name || "Website Visitor"}`
-      );
-      const bodyLines = [
-        `Name: ${name}`,
-        `Email: ${email}`,
-        phone ? `Phone: ${phone}` : null,
-        `Service Area: ${service}`,
-        "",
-        "Message:",
-        message,
-      ].filter(Boolean);
-      const body = encodeURIComponent(bodyLines.join("\n"));
-
-      const status = document.getElementById("form-status");
-      if (status) {
-        status.innerHTML =
-          'Your email application is opening with this inquiry addressed to <strong>audit.psailaja@gmail.com</strong>. If it does not open automatically, please email us directly or call <strong>+91 9987577306</strong>.';
-        status.classList.add("show");
+      if (honey && honey.value) {
+        return; // Ignore automated spam bots
       }
 
-      window.location.href = `mailto:audit.psailaja@gmail.com?subject=${subject}&body=${body}`;
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Sending Inquiry…";
+      }
+      if (status) {
+        status.className = "form-status";
+        status.textContent = "";
+      }
+
+      const payload = {
+        Name: name,
+        email: email,
+        Phone: phone || "Not provided",
+        "Service Area": service,
+        Message: message,
+        _subject: `Website Inquiry: ${service} — ${name || "Visitor"}`,
+        _template: "table",
+      };
+
+      try {
+        const res = await fetch(
+          "https://formsubmit.co/ajax/audit.psailaja@gmail.com",
+          {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              Accept: "application/json",
+            },
+            body: JSON.stringify(payload),
+          }
+        );
+
+        const data = await res.json().catch(() => ({}));
+        if (res.ok && String(data.success) !== "false") {
+          contactForm.reset();
+          if (status) {
+            status.innerHTML =
+              "<strong>Thank you!</strong> Your inquiry has been submitted and sent to <strong>audit.psailaja@gmail.com</strong>.";
+            status.className = "form-status show success";
+          }
+        } else {
+          throw new Error(data.message || "Submission failed");
+        }
+      } catch (_) {
+        if (status) {
+          status.innerHTML =
+            'We could not submit the form automatically right now. Please email <a href="mailto:audit.psailaja@gmail.com"><strong>audit.psailaja@gmail.com</strong></a> directly or call <a href="tel:+919987577306"><strong>+91 9987577306</strong></a>.';
+          status.className = "form-status show error";
+        }
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Send Inquiry";
+        }
+      }
     });
   }
 })();

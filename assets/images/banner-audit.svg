@@ -1,28 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 420" width="1440" height="420" preserveAspectRatio="xMidYMid slice">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 410" width="1440" height="410" preserveAspectRatio="xMidYMid slice">
   <defs>
     <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#081C30"/>
-      <stop offset="55%" stop-color="#113B63"/>
-      <stop offset="100%" stop-color="#1A527D"/>
+      <stop offset="0%" stop-color="#07182A"/>
+      <stop offset="55%" stop-color="#0F3559"/>
+      <stop offset="100%" stop-color="#145886"/>
     </linearGradient>
-    <radialGradient id="glowGold" cx="80%" cy="20%" r="45%">
-      <stop offset="0%" stop-color="#DCB84F" stop-opacity="0.22"/>
+    <radialGradient id="glowGold" cx="80%" cy="20%" r="48%">
+      <stop offset="0%" stop-color="#DCB84F" stop-opacity="0.26"/>
       <stop offset="100%" stop-color="#DCB84F" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid2" width="48" height="48" patternUnits="userSpaceOnUse">
       <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
     </pattern>
   </defs>
-  <rect width="1440" height="420" fill="url(#bg2)"/>
-  <rect width="1440" height="420" fill="url(#grid2)"/>
-  <rect width="1440" height="420" fill="url(#glowGold)"/>
+  <rect width="1440" height="410" fill="url(#bg2)"/>
+  <rect width="1440" height="410" fill="url(#grid2)"/>
+  <rect width="1440" height="410" fill="url(#glowGold)"/>
 
-  <!-- Right side editorial graphic: financial statements + rising bars + audit shield -->
-  <g transform="translate(810, 56)">
-    <rect x="0" y="20" width="290" height="310" rx="10" fill="#FFFFFF" fill-opacity="0.96"/>
+  <!-- Right side editorial graphic: statutory audit report + checkmark seal + governance card -->
+  <g transform="translate(820, 48)">
+    <rect x="0" y="20" width="290" height="310" rx="10" fill="#FFFFFF" fill-opacity="0.97"/>
     <rect x="0" y="20" width="290" height="44" rx="10" fill="#0F2942"/>
     <rect x="0" y="54" width="290" height="10" fill="#0F2942"/>
-    <text x="20" y="48" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#DCB84F" letter-spacing="1.5">AUDIT &amp; ASSURANCE</text>
+    <text x="20" y="48" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#DCB84F" letter-spacing="1.6">STATUTORY AUDIT</text>
     <g stroke="#CBD5E1" stroke-width="3" stroke-linecap="round">
       <line x1="22" y1="92" x2="210" y2="92"/>
       <line x1="22" y1="120" x2="255" y2="120"/>
@@ -37,27 +37,32 @@
       <rect x="220" y="155" width="32" height="152" rx="3" fill="#55B848"/>
     </g>
     <!-- Audit Check badge -->
-    <g transform="translate(260, -10)">
-      <circle cx="80" cy="80" r="68" fill="#145886" stroke="#DCB84F" stroke-width="4"/>
+    <g transform="translate(256, -8)">
+      <circle cx="80" cy="80" r="66" fill="#145886" stroke="#DCB84F" stroke-width="4"/>
       <path d="M 48 80 L 70 102 L 114 56" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <!-- Floating governance card -->
-    <g transform="translate(245, 165)">
-      <rect width="265" height="130" rx="10" fill="#0B2239" stroke="#C59B27" stroke-width="2"/>
-      <text x="20" y="34" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#DCB84F" letter-spacing="1.4">INTERNAL CONTROLS</text>
-      <text x="20" y="64" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#FFFFFF">IFC &amp; Risk Advisory</text>
-      <text x="20" y="92" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#CBD5E1">SOP design, Board reporting</text>
-      <text x="20" y="112" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#CBD5E1">&amp; statutory compliance reviews</text>
+    <!-- Floating assurance card -->
+    <g transform="translate(242, 165)">
+      <rect width="275" height="132" rx="10" fill="#0B2239" stroke="#C59B27" stroke-width="2"/>
+      <text x="20" y="34" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#DCB84F" letter-spacing="1.4">ASSURANCE &amp; COMPLIANCE</text>
+      <text x="20" y="65" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#FFFFFF">Statutory &amp; Tax Audit</text>
+      <text x="20" y="93" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#CBD5E1">Certifications, IFC reviews,</text>
+      <text x="20" y="113" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#CBD5E1">IPO restatements &amp; IFRS</text>
     </g>
   </g>
 
   <!-- Left headline block -->
-  <g transform="translate(88, 92)">
-    <rect x="0" y="0" width="82" height="4" fill="#DCB84F" rx="2"/>
-    <text x="0" y="34" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#DCB84F" letter-spacing="2.4">P SAILAJA &amp; ASSOCIATES &#8226; EST. 2016</text>
-    <text x="0" y="92" font-family="Georgia, serif" font-size="48" font-weight="700" fill="#FFFFFF">Audit, Assurance &amp;</text>
-    <text x="0" y="148" font-family="Georgia, serif" font-size="48" font-weight="700" fill="#FFFFFF">Corporate Governance</text>
-    <text x="0" y="196" font-family="'Segoe UI', Arial, sans-serif" font-size="19" fill="#E2E8F0">Helping you stay ahead with rigorous audits, certifications,</text>
-    <text x="0" y="224" font-family="'Segoe UI', Arial, sans-serif" font-size="19" fill="#E2E8F0">internal financial controls, and transparent reporting.</text>
+  <g transform="translate(88, 76)">
+    <rect x="0" y="0" width="240" height="28" rx="14" fill="#C59B27" fill-opacity="0.2" stroke="#DCB84F" stroke-width="1"/>
+    <text x="120" y="19" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#DCB84F" letter-spacing="1.8">CORE PRACTICE AREA</text>
+    <text x="0" y="88" font-family="Georgia, serif" font-size="50" font-weight="700" fill="#FFFFFF">Statutory Audit &amp;</text>
+    <text x="0" y="144" font-family="Georgia, serif" font-size="50" font-weight="700" fill="#FFFFFF">Corporate Assurance</text>
+    <text x="0" y="196" font-family="'Segoe UI', Arial, sans-serif" font-size="18.5" fill="#E2E8F0">Financial statement audits, statutory &amp; legal</text>
+    <text x="0" y="224" font-family="'Segoe UI', Arial, sans-serif" font-size="18.5" fill="#E2E8F0">certifications, tax &amp; GST audits, and governance.</text>
+    <g transform="translate(0, 248)">
+      <rect x="0" y="0" width="160" height="32" rx="6" fill="#C59B27"/>
+      <text x="80" y="21" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#081523" letter-spacing="0.4">P Sailaja &amp; Associates</text>
+      <text x="176" y="21" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#DCB84F" letter-spacing="0.6">Established 2016 &#8226; Navi Mumbai</text>
+    </g>
   </g>
 </svg>

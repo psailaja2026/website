@@ -3,11 +3,11 @@
 Static corporate website for **P Sailaja & Associates, Chartered Accountants** (Kharghar, Navi Mumbai), designed for zero-build hosting on **GitHub Pages**.
 
 ## Pages Included
-- `index.html` — Home page (hero, firm highlights, 7 service areas, partner spotlight, major clients)
+- `index.html` — Home page (hero, firm highlights, 7 service areas, partner spotlight, major industries served)
 - `about.html` — About the Firm (established 2016, ethics, core values)
 - `team.html` — Leadership & Partner Profiles (CA P. Sailaja & CA Paluri Venkateswara Rao)
 - `services.html` — Detailed breakdown of all 7 service verticals
-- `clients.html` — Major clients and diverse industry sectors served
+- `clients.html` — Clients in Major Industries (sectors only, per ICAI guidelines)
 - `knowledge-bank.html` — Interactive calculators (GST, Income Tax FY 2026–27 New Regime, EMI, HRA, Net Worth) and official portal links
 - `contact.html` — Office address, phone, email, inquiry composer (`mailto:`), and Google Maps embed
 - `404.html` — Custom GitHub Pages not-found page
